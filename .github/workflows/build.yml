@@ -1,0 +1,19 @@
+name: build
+on: [push, workflow_dispatch]
+jobs:
+  jar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Build
+        run: |
+          cd "$(dirname "$(find . -name pom.xml | head -n 1)")"
+          mvn -B package
+      - uses: actions/upload-artifact@v4
+        with:
+          name: LobbyPlugin
+          path: '**/target/LobbyPlugin-1.0.jar'
