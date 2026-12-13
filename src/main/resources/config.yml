@@ -1,0 +1,17 @@
+# اسم عالم اللوبي (أمر /setlobby يحدثه تلقائياً)
+lobby-world: lobby
+
+menu:
+  title: "&8اختر السيرفر"
+  rows: 3   # من 1 إلى 6
+
+# لإضافة سيرفر جديد: انسخ البلوك وغير اسمه و slot
+servers:
+  boxpvp:
+    name: "&b&lBox PvP"
+    material: ELYTRA
+    slot: 13        # مكانه في القائمة (يبدأ من 0)
+    host: ""        # حط الآي بي هنا، مثال: play.example.com
+    port: 25565
+    lore:
+      - "&7اضغط للدخول"

@@ -1,0 +1,14 @@
+name: LobbyPlugin
+version: '1.0'
+main: me.lobby.LobbyPlugin
+api-version: '1.21'
+commands:
+  setlobby:
+    description: Set the lobby spawn
+    permission: lobby.admin
+  lobbyreload:
+    description: Reload the config
+    permission: lobby.admin
+permissions:
+  lobby.admin:
+    default: op
